@@ -1846,6 +1846,7 @@
 0.0.0.0 spacestation14.io
 0.0.0.0 spaceuniversegame.com
 0.0.0.0 spellforce.jowood.com
+0.0.0.0 spellfray.com
 0.0.0.0 spellwake.com
 0.0.0.0 sphere.nikitaonline.ru
 0.0.0.0 spiderwebsoftware.com
