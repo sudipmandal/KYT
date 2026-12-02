@@ -397,6 +397,7 @@
 0.0.0.0 curve-digital.com
 0.0.0.0 customrobo.com
 0.0.0.0 cwbicknese.wixsite.com
+0.0.0.0 cyberika.online
 0.0.0.0 cyberpunkdreams.net
 0.0.0.0 cyoentertainment.com
 0.0.0.0 cypressinheritance.com
@@ -769,6 +770,7 @@
 0.0.0.0 g123.jp
 0.0.0.0 gaarabis.free.fr
 0.0.0.0 gab.com
+0.0.0.0 gachiakutagame.com2us.com
 0.0.0.0 gaddygames.com
 0.0.0.0 gaijin.ru
 0.0.0.0 gamaverse.com
@@ -1597,6 +1599,7 @@
 0.0.0.0 raidshadowlegends.com
 0.0.0.0 rainbowdevs.com
 0.0.0.0 rainstory.games
+0.0.0.0 rakeingrass.com
 0.0.0.0 raven2w.netmarble.com
 0.0.0.0 rawindies.com
 0.0.0.0 re-legion.icecodegames.com
@@ -2367,6 +2370,7 @@
 0.0.0.0 www.ansalon.net
 0.0.0.0 www.appaspapas.com
 0.0.0.0 www.apprenticearrivinggame.com
+0.0.0.0 www.appulsegame.com
 0.0.0.0 www.aq.com
 0.0.0.0 www.aquabyss.com
 0.0.0.0 www.aquanox.com
@@ -3056,6 +3060,7 @@
 0.0.0.0 www.holdfastgame.com
 0.0.0.0 www.hololive-dreams.com
 0.0.0.0 www.holotna.com
+0.0.0.0 www.holy-horror.jp
 0.0.0.0 www.holypotatoesgame.com
 0.0.0.0 www.homenetgames.com
 0.0.0.0 www.honestroguegames.com
