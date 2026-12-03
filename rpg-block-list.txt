@@ -149,6 +149,7 @@
 0.0.0.0 asia.sega.com
 0.0.0.0 assaultlily.jp
 0.0.0.0 astra.hybeim.com
+0.0.0.0 astrabestiary.com
 0.0.0.0 astraeoratio.plaync.com
 0.0.0.0 astria-ascending.com
 0.0.0.0 astronarch.com
@@ -1276,6 +1277,7 @@
 0.0.0.0 moonlighterthegame.com
 0.0.0.0 morenori.com
 0.0.0.0 morningglows.wixsite.com
+0.0.0.0 mossbackgame.com
 0.0.0.0 mrealms.com
 0.0.0.0 mrmine.com
 0.0.0.0 msawk.haoplay.com
@@ -1664,6 +1666,7 @@
 0.0.0.0 roguemance.com
 0.0.0.0 roguempire.com
 0.0.0.0 roguestarrescue.com
+0.0.0.0 roguestory.io
 0.0.0.0 roguetemple.com
 0.0.0.0 roguetrader.owlcat.games
 0.0.0.0 rogule.com
@@ -2683,6 +2686,7 @@
 0.0.0.0 www.deltarune.com
 0.0.0.0 www.delveinteractive.com
 0.0.0.0 www.delvergame.com
+0.0.0.0 www.denneko.com
 0.0.0.0 www.desktopdungeons.net
 0.0.0.0 www.despotsgame.com
 0.0.0.0 www.destinythegame.com
@@ -2721,6 +2725,7 @@
 0.0.0.0 www.dontstarvegame.com
 0.0.0.0 www.doomrpg.com
 0.0.0.0 www.dosthegame.com
+0.0.0.0 www.dotemu.com
 0.0.0.0 www.dq11.com
 0.0.0.0 www.dq11.jp
 0.0.0.0 www.dqix.jp
