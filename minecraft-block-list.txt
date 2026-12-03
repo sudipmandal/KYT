@@ -524,6 +524,7 @@
 0.0.0.0 alte2.minehut.gg
 0.0.0.0 alter5mp.aternos.me
 0.0.0.0 altermc.net
+0.0.0.0 alternat2.minehut.gg
 0.0.0.0 altertails.aternos.me
 0.0.0.0 altgarissmp.minehut.gg
 0.0.0.0 altinelmasmp.aternos.me
@@ -710,6 +711,7 @@
 0.0.0.0 apexanarchyp.minehut.gg
 0.0.0.0 apexmc.xubi.org
 0.0.0.0 apexmcnet.aternos.me
+0.0.0.0 apexranked.minehut.gg
 0.0.0.0 apexrealmsmp0.minekeep.gg
 0.0.0.0 apexsmp-4aep.aternos.me
 0.0.0.0 apexsmp-n0dk.aternos.me
@@ -1294,6 +1296,7 @@
 0.0.0.0 bedrock.greekheaven.net
 0.0.0.0 bedrock.havenshiremc.net
 0.0.0.0 bedrock.imaginefun.net
+0.0.0.0 bedrock.imperiumblock.com.br
 0.0.0.0 bedrock.jongames.com
 0.0.0.0 bedrock.justvanilla.net
 0.0.0.0 bedrock.knightnw.com
@@ -1533,6 +1536,7 @@
 0.0.0.0 blissitykits.minehut.gg
 0.0.0.0 blissjdk.minehut.gg
 0.0.0.0 blissk1tz.minehut.gg
+0.0.0.0 blisskings.minehut.gg
 0.0.0.0 blissmpkitss.minehut.gg
 0.0.0.0 blissmpq.minehut.gg
 0.0.0.0 blissplace.minehut.gg
@@ -3280,6 +3284,7 @@
 0.0.0.0 drakensforgemc.playit.pub
 0.0.0.0 drakoria.fenixhearth.com
 0.0.0.0 drakurasmp.minehut.gg
+0.0.0.0 drammensere.minehut.gg
 0.0.0.0 drapect.aternos.me
 0.0.0.0 draugz.aternos.me
 0.0.0.0 dravoragens.minehut.gg
@@ -5716,6 +5721,7 @@
 0.0.0.0 java.adderall.ir
 0.0.0.0 java.archyverse.org
 0.0.0.0 java.carrot-craft.org
+0.0.0.0 java.chaimon.com
 0.0.0.0 java.clever-teaching.com
 0.0.0.0 java.craftclue.rocks
 0.0.0.0 java.eggcraft.org
@@ -6129,6 +6135,7 @@
 0.0.0.0 kingsplayground.fun
 0.0.0.0 kingssmpkit.minehut.gg
 0.0.0.0 kingtzyb.aternos.me
+0.0.0.0 kingvenom.minehut.gg
 0.0.0.0 kingzunited.aternos.me
 0.0.0.0 kinsmansmp3i4b.aternos.me
 0.0.0.0 kiokuregion.com
@@ -6809,6 +6816,7 @@
 0.0.0.0 macefightsmp.minehut.gg
 0.0.0.0 maceify.minehut.gg
 0.0.0.0 maceifygens.minehut.gg
+0.0.0.0 maceifyhub.minehut.gg
 0.0.0.0 macekits.minehut.gg
 0.0.0.0 macelegends.minehut.gg
 0.0.0.0 macepixel.minekeep.gg
@@ -6929,6 +6937,7 @@
 0.0.0.0 map.northdeer.de
 0.0.0.0 map.ogcraft.org
 0.0.0.0 map.ordinary-smp.com
+0.0.0.0 map.playnovatek.net
 0.0.0.0 map.protosmp.net
 0.0.0.0 map.rexkraft.com
 0.0.0.0 map.royale-mc.com
@@ -7159,6 +7168,7 @@
 0.0.0.0 mc.battle.lat
 0.0.0.0 mc.bcraft.com.br
 0.0.0.0 mc.beaconofserenity.com
+0.0.0.0 mc.bearmc.pro
 0.0.0.0 mc.bebrashield.net
 0.0.0.0 mc.bedwars.lol
 0.0.0.0 mc.bendinghub.net
@@ -7875,6 +7885,7 @@
 0.0.0.0 mc.primesurvival.net
 0.0.0.0 mc.princenetwork.ro
 0.0.0.0 mc.privateserv.net
+0.0.0.0 mc.projectchaos.club
 0.0.0.0 mc.projectforce.online
 0.0.0.0 mc.projectnewtomorrow.org
 0.0.0.0 mc.promptt.org
@@ -7924,6 +7935,7 @@
 0.0.0.0 mc.requiemsmp.net
 0.0.0.0 mc.resurgence.gg
 0.0.0.0 mc.retromc.org
+0.0.0.0 mc.retrosfactions.net
 0.0.0.0 mc.revival-craft.com
 0.0.0.0 mc.rexxiecraft.net
 0.0.0.0 mc.rezzcraft.us
@@ -8144,6 +8156,7 @@
 0.0.0.0 mc.valhalabr.online
 0.0.0.0 mc.valhallacraft.org
 0.0.0.0 mc.valkyrian-network.com
+0.0.0.0 mc.valnoria.fr
 0.0.0.0 mc.vanguardmc.org
 0.0.0.0 mc.vanillaexperience.org
 0.0.0.0 mc.vanillahigh.net
@@ -8528,6 +8541,7 @@
 0.0.0.0 mgu.one
 0.0.0.0 mhcontest.minehut.gg
 0.0.0.0 mhdunemc.minehut.gg
+0.0.0.0 mhfishing.minehut.gg
 0.0.0.0 mhisverybad.minehut.gg
 0.0.0.0 mhyticz.aternos.me
 0.0.0.0 miastocraft.aternos.me
@@ -8855,6 +8869,7 @@
 0.0.0.0 modded-vanilla.com
 0.0.0.0 modded.net
 0.0.0.0 moddedcraftsmp.aternos.me
+0.0.0.0 moddedrealms.minehut.gg
 0.0.0.0 moddedshipserver.aternos.me
 0.0.0.0 moddlesmp.minekeep.gg
 0.0.0.0 model-earth.my.pebble.host
@@ -8961,6 +8976,7 @@
 0.0.0.0 mrkurdish.exaroton.me
 0.0.0.0 mrlever.mcsh.io
 0.0.0.0 mrnarutoyt2023.aternos.me
+0.0.0.0 mrpengxx.minehut.gg
 0.0.0.0 mrtafflesmc.aternos.me
 0.0.0.0 mrtommysmp.minehut.gg
 0.0.0.0 ms.leafcraft.gg
@@ -9339,6 +9355,7 @@
 0.0.0.0 nexoscom.aternos.me
 0.0.0.0 nexserver.site
 0.0.0.0 next.mym.li
+0.0.0.0 nextgenblock.minehut.gg
 0.0.0.0 nextium.play.hosting
 0.0.0.0 nextlvl.uk
 0.0.0.0 nexulasmp.top
@@ -9496,6 +9513,7 @@
 0.0.0.0 normalsurvival231.aternos.me
 0.0.0.0 normalsurvivel.aternos.me
 0.0.0.0 normanpro2013a.aternos.me
+0.0.0.0 normasmps.minehut.gg
 0.0.0.0 northdeer.de
 0.0.0.0 northern-surplus.gl.joinmc.link
 0.0.0.0 northfall.dat.gg
@@ -10060,6 +10078,7 @@
 0.0.0.0 petfields.minehut.gg
 0.0.0.0 petike55.aternos.me
 0.0.0.0 petridish.plumkisser.com
+0.0.0.0 petunia.my.pebble.host
 0.0.0.0 peve.mc-server.net
 0.0.0.0 peww.minehut.gg
 0.0.0.0 pgcraft7.dragohost.cloud
@@ -10387,6 +10406,7 @@
 0.0.0.0 play.atlanticedgebd.xyz
 0.0.0.0 play.atlantismc.fun
 0.0.0.0 play.atlantismc.net
+0.0.0.0 play.atlarion.eu
 0.0.0.0 play.atlas-smp.org
 0.0.0.0 play.atlassmp.com
 0.0.0.0 play.atlesrealm.fun
@@ -11267,6 +11287,7 @@
 0.0.0.0 play.fordmc.xyz
 0.0.0.0 play.foreverplay.ga
 0.0.0.0 play.forgedsmp.com
+0.0.0.0 play.forgemintsmp.com
 0.0.0.0 play.forgesmp.net
 0.0.0.0 play.forgottensanctuary.us
 0.0.0.0 play.forgottensmp.net
@@ -11512,6 +11533,7 @@
 0.0.0.0 play.horizonsmp.com
 0.0.0.0 play.horizonssmp.net
 0.0.0.0 play.horseworldmc.com
+0.0.0.0 play.hoss-factions.com
 0.0.0.0 play.hosthorde.com
 0.0.0.0 play.hosting
 0.0.0.0 play.howhit.net
@@ -11910,6 +11932,7 @@
 0.0.0.0 play.maxxedmc.com
 0.0.0.0 play.maxxormc.in
 0.0.0.0 play.mayari.space
+0.0.0.0 play.maydaysmp.net
 0.0.0.0 play.mazecraftmc.fun
 0.0.0.0 play.mc-ages.com
 0.0.0.0 play.mc-aires.com
