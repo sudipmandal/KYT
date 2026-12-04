@@ -408,6 +408,7 @@
 0.0.0.0 d-rpg.com
 0.0.0.0 dadquestgame.com
 0.0.0.0 dag.blk-quest.com
+0.0.0.0 dagmagames.com
 0.0.0.0 daisho.game
 0.0.0.0 dakecraft.com
 0.0.0.0 damascusgear.net
@@ -2410,6 +2411,7 @@
 0.0.0.0 www.astonia.eu
 0.0.0.0 www.astoniaresurgence.com
 0.0.0.0 www.astraltournament.com
+0.0.0.0 www.astronauts.co.jp
 0.0.0.0 www.atari.com
 0.0.0.0 www.ateam-entertainment.com
 0.0.0.0 www.atitd.com
