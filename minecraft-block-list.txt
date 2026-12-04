@@ -223,6 +223,7 @@
 0.0.0.0 6.tcp.ngrok.io
 0.0.0.0 60b60t.aternos.me
 0.0.0.0 60secondz.minehut.gg
+0.0.0.0 616.world
 0.0.0.0 61b61t.gimzonodes.space
 0.0.0.0 61isabully.minehut.gg
 0.0.0.0 64289142.minehut.gg
@@ -908,6 +909,7 @@
 0.0.0.0 astramc.playwithbao.com
 0.0.0.0 astranetworks.mcsh.io
 0.0.0.0 astrapr.minehut.gg
+0.0.0.0 astraxsmp.scrim.club
 0.0.0.0 astraysmp.falixsrv.me
 0.0.0.0 astrion.aternos.me
 0.0.0.0 astrixsmp.net
@@ -1053,6 +1055,7 @@
 0.0.0.0 avn.gg
 0.0.0.0 avocadocafe.aternos.me
 0.0.0.0 avomancebng.apexmc.co
+0.0.0.0 avorkgens.minehut.gg
 0.0.0.0 avosmp.net
 0.0.0.0 avvbox.aternos.me
 0.0.0.0 awa.mcservers.win
@@ -1936,6 +1939,7 @@
 0.0.0.0 buzz.chunklock.com
 0.0.0.0 buzz.clickitup.net
 0.0.0.0 buzz.cloudworld.gg
+0.0.0.0 buzz.cnation.net
 0.0.0.0 buzz.convicted.gg
 0.0.0.0 buzz.cosmosmc.org
 0.0.0.0 buzz.cozycraft.gg
@@ -3090,6 +3094,7 @@
 0.0.0.0 dhruvesh2022bicd.aternos.me
 0.0.0.0 dhruvzsmp.aternos.me
 0.0.0.0 diabolus.in.rs
+0.0.0.0 diamondaim.falixsrv.me
 0.0.0.0 diamondanarchy.aternos.me
 0.0.0.0 diamondapple.aternos.me
 0.0.0.0 diamondaxe.mcsh.io
@@ -3142,6 +3147,7 @@
 0.0.0.0 disboxx.minehut.gg
 0.0.0.0 disc.pixelretreat.com
 0.0.0.0 discord.havoc.games
+0.0.0.0 discord.heroxwar.com
 0.0.0.0 discord.holocraft.club
 0.0.0.0 discord.meridianmc.xyz
 0.0.0.0 discord.mineguesser.net
@@ -3569,6 +3575,7 @@
 0.0.0.0 elite.rapy.gg
 0.0.0.0 eliteacademyrp.mcsh.io
 0.0.0.0 eliteanarchy.org
+0.0.0.0 eliteender.minehut.gg
 0.0.0.0 eliteminecraftsmp.aternos.me
 0.0.0.0 elitemoon.minehut.gg
 0.0.0.0 elitesmp.online
@@ -4012,10 +4019,12 @@
 0.0.0.0 farmfriendz.minehut.gg
 0.0.0.0 farmland.mcplay.fun
 0.0.0.0 farmme.minehut.gg
+0.0.0.0 fartfartnug.minehut.gg
 0.0.0.0 farukhmaroof100.aternos.me
 0.0.0.0 fast-hobby.gl.joinmc.link
 0.0.0.0 fastbox.aternos.me
 0.0.0.0 fastfoods.minehut.gg
+0.0.0.0 fastmclifesteal.aternos.me
 0.0.0.0 fastnote.falixsrv.me
 0.0.0.0 fatalfluff.minehut.gg
 0.0.0.0 fatalitynetwork.us
@@ -4569,6 +4578,7 @@
 0.0.0.0 genesissmp.mooo.com
 0.0.0.0 genfeast.com
 0.0.0.0 genfields.minehut.gg
+0.0.0.0 genfruit.bedrock.minehut.gg
 0.0.0.0 genfruit.minehut.gg
 0.0.0.0 gengar.enchantmc.com
 0.0.0.0 genhollow.minehut.gg
@@ -5248,6 +5258,7 @@
 0.0.0.0 horizons-network.com
 0.0.0.0 horizonsend.net
 0.0.0.0 horizonsmp.ultramc.co
+0.0.0.0 horizonsmpmc.minehut.gg
 0.0.0.0 horizontemc.com
 0.0.0.0 horrider.minehut.gg
 0.0.0.0 horro.play.minecraftpe
@@ -5713,10 +5724,12 @@
 0.0.0.0 jamesy541.aternos.me
 0.0.0.0 janefinch.minehut.gg
 0.0.0.0 jangawars.club
+0.0.0.0 januarygrind.minehut.gg
 0.0.0.0 jarsmp.modrinth.gg
 0.0.0.0 jasimlegend6.aternos.me
 0.0.0.0 jatinispro.aternos.me
 0.0.0.0 jatinsai206dup9.aternos.me
+0.0.0.0 java-likesmp.aternos.me
 0.0.0.0 java.0punt1.nl
 0.0.0.0 java.adderall.ir
 0.0.0.0 java.archyverse.org
@@ -6065,6 +6078,7 @@
 0.0.0.0 keremsalturk.aternos.me
 0.0.0.0 keriasmp.usga.me
 0.0.0.0 kerimessen.minehut.gg
+0.0.0.0 kervan.obasmp.com
 0.0.0.0 kesionetwork.fr
 0.0.0.0 kevin2.minehut.gg
 0.0.0.0 kevin545214.aternos.me
@@ -7125,6 +7139,7 @@
 0.0.0.0 mc.asterareborn.net
 0.0.0.0 mc.asterixmc.fun
 0.0.0.0 mc.asteroide.cc
+0.0.0.0 mc.astralkore.com
 0.0.0.0 mc.astraxmc.net
 0.0.0.0 mc.astrelixmc.com
 0.0.0.0 mc.astrocraft.org
@@ -7993,6 +8008,7 @@
 0.0.0.0 mc.sharifwebz.xyz
 0.0.0.0 mc.sharpennd.xyz
 0.0.0.0 mc.sheepserver.im
+0.0.0.0 mc.shihaam.me
 0.0.0.0 mc.shipfight.com
 0.0.0.0 mc.shocksmp.com
 0.0.0.0 mc.shroomsmp.com
@@ -8162,6 +8178,7 @@
 0.0.0.0 mc.vanillahigh.net
 0.0.0.0 mc.vanillahype.com
 0.0.0.0 mc.vanillarealms.com
+0.0.0.0 mc.vanillaserv.net
 0.0.0.0 mc.vanillasquad.com
 0.0.0.0 mc.vantagemp.ro
 0.0.0.0 mc.vastworld.net
@@ -8451,6 +8468,7 @@
 0.0.0.0 mcwar.co
 0.0.0.0 mcwiththeg2.minehut.gg
 0.0.0.0 mcwiththegro.minehut.gg
+0.0.0.0 mcworld6000.minehut.gg
 0.0.0.0 mcx.gg
 0.0.0.0 mcx.life
 0.0.0.0 md-1.aerocloud.id
@@ -8527,6 +8545,7 @@
 0.0.0.0 meta-union.com
 0.0.0.0 metabox.icsv.pl
 0.0.0.0 metacraft.my.pebble.host
+0.0.0.0 metalhaven.mc.gg
 0.0.0.0 metamc.it
 0.0.0.0 metaverse.theuplift.world
 0.0.0.0 meteorite.minecraft.best
@@ -8623,6 +8642,7 @@
 0.0.0.0 minecraft.goplay.pk
 0.0.0.0 minecraft.hidenplay.net
 0.0.0.0 minecraft.k3-gaming.com
+0.0.0.0 minecraft.klungo.com
 0.0.0.0 minecraft.lataverne.me
 0.0.0.0 minecraft.lostshard.com
 0.0.0.0 minecraft.mawkworks.com
@@ -11664,6 +11684,7 @@
 0.0.0.0 play.junmc.fun
 0.0.0.0 play.just-mc.com
 0.0.0.0 play.justminecraft.org
+0.0.0.0 play.justysurvival.com
 0.0.0.0 play.k4m0b4.com
 0.0.0.0 play.kaasblocksmp.nl
 0.0.0.0 play.kaascraft.nl
@@ -12285,6 +12306,7 @@
 0.0.0.0 play.nightshadecobbled.com
 0.0.0.0 play.nightshadesmc.in
 0.0.0.0 play.nightshadesmp.net
+0.0.0.0 play.nightsmp.net
 0.0.0.0 play.nightstone.org
 0.0.0.0 play.ninden.net
 0.0.0.0 play.nircraft.com
@@ -12753,6 +12775,7 @@
 0.0.0.0 play.runic-paradise.com
 0.0.0.0 play.rupsmc.com
 0.0.0.0 play.rushmc.lat
+0.0.0.0 play.rushsmp.uk
 0.0.0.0 play.ruthless-smp.fun
 0.0.0.0 play.ruthlesspvp.us
 0.0.0.0 play.ryzionmc.com
