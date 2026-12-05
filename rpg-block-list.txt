@@ -2421,6 +2421,7 @@
 0.0.0.0 www.atomicrops.com
 0.0.0.0 www.atonethegame.com
 0.0.0.0 www.atorcoppe.com
+0.0.0.0 www.aurochdigital.com
 0.0.0.0 www.aurora-dusk.com
 0.0.0.0 www.autarcadev.com
 0.0.0.0 www.authorkurt.com
@@ -3968,6 +3969,7 @@
 0.0.0.0 www.ultizerogames.com
 0.0.0.0 www.ultrarunaway.com
 0.0.0.0 www.underlight.com
+0.0.0.0 www.undermire.com
 0.0.0.0 www.underworldascendant.com
 0.0.0.0 www.unitedlabelgames.com
 0.0.0.0 www.unitopia.de
