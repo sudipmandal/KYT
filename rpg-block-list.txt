@@ -601,6 +601,7 @@
 0.0.0.0 elderscrollsonline.com
 0.0.0.0 eldyn.io
 0.0.0.0 electron.triangle4.com
+0.0.0.0 elementsdestiny.de
 0.0.0.0 elementsofdreams.com
 0.0.0.0 elexgame.com
 0.0.0.0 elmarion.ru
@@ -1656,6 +1657,7 @@
 0.0.0.0 ro2.gnjoy.com
 0.0.0.0 roblox.vnggames.com
 0.0.0.0 robotloveskitty.com
+0.0.0.0 rockbeasts.com
 0.0.0.0 rogalia.ru
 0.0.0.0 rogue.epixx.org
 0.0.0.0 roguebook.net
