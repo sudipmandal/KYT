@@ -1259,6 +1259,7 @@
 0.0.0.0 mo.ee
 0.0.0.0 mob.starlegends.com
 0.0.0.0 mobile.nexon.co.jp
+0.0.0.0 mobile.riseonlineworld.com
 0.0.0.0 mobiusff.square-enix-games.com
 0.0.0.0 modusgames.com
 0.0.0.0 mom-skvader.com
@@ -3445,6 +3446,7 @@
 0.0.0.0 www.pathologic-game.com
 0.0.0.0 www.patreon.com
 0.0.0.0 www.pavrgame.com
+0.0.0.0 www.peacebreakstudio.com
 0.0.0.0 www.peakwaysoftware.com
 0.0.0.0 www.peculiar-games.com
 0.0.0.0 www.perchang.com
