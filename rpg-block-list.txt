@@ -469,6 +469,7 @@
 0.0.0.0 defroids.com
 0.0.0.0 dejima.games
 0.0.0.0 dekovir.com
+0.0.0.0 delalo.com.br
 0.0.0.0 deltatraveler.vyletbunni.com
 0.0.0.0 delversdrop.com
 0.0.0.0 demongaze.jp
@@ -1029,6 +1030,7 @@
 0.0.0.0 jx3.xoyo.com
 0.0.0.0 kaijubigbattelgame.blogspot.com
 0.0.0.0 kaiontale.com
+0.0.0.0 kaleidorider.qq.com
 0.0.0.0 kalonline.gameagit.com
 0.0.0.0 kamibakocube.com
 0.0.0.0 kandria.com
