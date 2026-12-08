@@ -281,6 +281,7 @@
 0.0.0.0 aalupurismp.aternos.me
 0.0.0.0 abacaxu.aternos.me
 0.0.0.0 abdelrahman5532.aternos.me
+0.0.0.0 abdmaluk.minehut.gg
 0.0.0.0 abdullahh.aternos.me
 0.0.0.0 abestsmp.aternos.me
 0.0.0.0 abhibhai2212smp.aternos.me
@@ -1310,6 +1311,7 @@
 0.0.0.0 bedrock.havenshiremc.net
 0.0.0.0 bedrock.imaginefun.net
 0.0.0.0 bedrock.imperiumblock.com.br
+0.0.0.0 bedrock.infectedmc.com
 0.0.0.0 bedrock.jongames.com
 0.0.0.0 bedrock.justvanilla.net
 0.0.0.0 bedrock.knightnw.com
@@ -1698,6 +1700,7 @@
 0.0.0.0 bogandada.aternos.me
 0.0.0.0 bogloween.minehut.gg
 0.0.0.0 boigasmp.aternos.me
+0.0.0.0 boiissmp.minehut.gg
 0.0.0.0 bokibatina4321.aternos.me
 0.0.0.0 bokunatnat.aternos.me
 0.0.0.0 boldfun.aternos.me
@@ -2008,6 +2011,7 @@
 0.0.0.0 buzz.seiky.net
 0.0.0.0 buzz.siphonmc.net
 0.0.0.0 buzz.spiritsmp.net
+0.0.0.0 buzz.survivaladventures.net
 0.0.0.0 buzz.syncsmp.com
 0.0.0.0 buzz.terraemc.net
 0.0.0.0 buzz.thepondmc.com
@@ -2227,6 +2231,7 @@
 0.0.0.0 cherrygods.aternos.me
 0.0.0.0 cherrymc.asia
 0.0.0.0 cherrypvp.net
+0.0.0.0 cherryroll.minehut.gg
 0.0.0.0 cherrysmp.top
 0.0.0.0 cherryvalley.cookiehost.uk
 0.0.0.0 chestcraft.pl
@@ -2767,6 +2772,7 @@
 0.0.0.0 crownsgens.minehut.gg
 0.0.0.0 crownsmp.in
 0.0.0.0 crozycraft.aternos.me
+0.0.0.0 crstygekos.minehut.gg
 0.0.0.0 crucible.mcserver.us
 0.0.0.0 crusade-craft.net
 0.0.0.0 crusalis.net
@@ -4710,6 +4716,7 @@
 0.0.0.0 gladigloo.minehut.gg
 0.0.0.0 gladmc.minecraftoyna.com
 0.0.0.0 glass.tkmc.qzz.io
+0.0.0.0 glasssport.minehut.gg
 0.0.0.0 glaxeymc.aternos.me
 0.0.0.0 glazedsmp.playminecraft.online
 0.0.0.0 glazenleeuwe.minehut.gg
@@ -5140,6 +5147,7 @@
 0.0.0.0 hellspawnanarchy.org
 0.0.0.0 hellz3fd.aternos.me
 0.0.0.0 helpmeee.exaroton.me
+0.0.0.0 helvetia.minehut.gg
 0.0.0.0 henckel.servegame.com
 0.0.0.0 henerysmp.aternos.me
 0.0.0.0 henrysmp.bedrock.minekeep.gg
@@ -5251,6 +5259,7 @@
 0.0.0.0 hogwild69.minehut.gg
 0.0.0.0 hol1dayz.aternos.me
 0.0.0.0 holaserver-qymz.aternos.me
+0.0.0.0 holidayfun.minehut.gg
 0.0.0.0 hollowmere.xyz
 0.0.0.0 hollowsmp.net
 0.0.0.0 holotape.exaroton.me
@@ -6129,6 +6138,7 @@
 0.0.0.0 kevin2.minehut.gg
 0.0.0.0 kevin545214.aternos.me
 0.0.0.0 kevinwiththegamsmp.aternos.me
+0.0.0.0 kewllandia.minehut.gg
 0.0.0.0 kezgens.minehut.gg
 0.0.0.0 kg.ryan-simms.com
 0.0.0.0 khalid20.ploudos.me
@@ -7313,6 +7323,7 @@
 0.0.0.0 mc.comfysmp.com
 0.0.0.0 mc.comugamers.com
 0.0.0.0 mc.connectra.eu.com
+0.0.0.0 mc.conneqt.xyz
 0.0.0.0 mc.corelith.de
 0.0.0.0 mc.corruptedpixelgaming.com
 0.0.0.0 mc.corruptedworld.eu
@@ -7722,6 +7733,7 @@
 0.0.0.0 mc.maxcraft.eu.org
 0.0.0.0 mc.mazora.us
 0.0.0.0 mc.mc-laeuft.de
+0.0.0.0 mc.mch170.com
 0.0.0.0 mc.mcorigins.com
 0.0.0.0 mc.mcs.gg
 0.0.0.0 mc.mcslime.lt
@@ -8084,6 +8096,7 @@
 0.0.0.0 mc.siteb.xyz
 0.0.0.0 mc.skin-creator.com
 0.0.0.0 mc.sklyare.com
+0.0.0.0 mc.skuad.org
 0.0.0.0 mc.skullcraft.me
 0.0.0.0 mc.skyartisan.net
 0.0.0.0 mc.skyblade.pro
@@ -8900,6 +8913,7 @@
 0.0.0.0 mintsmp.net
 0.0.0.0 mintsurvival.com
 0.0.0.0 mintycraft1.aternos.me
+0.0.0.0 minumin.minehut.gg
 0.0.0.0 mip.twenture.net
 0.0.0.0 miraca.aesirmc.com
 0.0.0.0 miraclemondesmp.mcserver.host
@@ -10482,6 +10496,7 @@
 0.0.0.0 play.aspiriamc.com
 0.0.0.0 play.asteriacraft.xyz
 0.0.0.0 play.asteriax.net
+0.0.0.0 play.astermc.org
 0.0.0.0 play.astralclub.xyz
 0.0.0.0 play.astralmc.sbs
 0.0.0.0 play.astralmc.xyz
@@ -10790,6 +10805,7 @@
 0.0.0.0 play.cherrys.land
 0.0.0.0 play.cherrysmp.fun
 0.0.0.0 play.chewiecraft.net
+0.0.0.0 play.chibimc.xyz
 0.0.0.0 play.chickencraft.nl
 0.0.0.0 play.chickennetwork.fun
 0.0.0.0 play.chilitocrafters.net
@@ -10851,6 +10867,7 @@
 0.0.0.0 play.cobbleasia.net
 0.0.0.0 play.cobblechamps.com
 0.0.0.0 play.cobbleextra.fr
+0.0.0.0 play.cobbleisle.com
 0.0.0.0 play.cobblekingdoms.com
 0.0.0.0 play.cobbleland.com
 0.0.0.0 play.cobblemon-origins.com
@@ -11824,6 +11841,7 @@
 0.0.0.0 play.kothpvp.net
 0.0.0.0 play.kraftyverse.fun
 0.0.0.0 play.kroonlanden.nl
+0.0.0.0 play.krycoremc.fun
 0.0.0.0 play.krylexmc.com.tr
 0.0.0.0 play.kryonmc.net
 0.0.0.0 play.krypticmc.net
@@ -11918,6 +11936,7 @@
 0.0.0.0 play.lknextmc.cloud-ip.cc
 0.0.0.0 play.lksmp.fun
 0.0.0.0 play.lnm.wtf
+0.0.0.0 play.loadoutroulette.com
 0.0.0.0 play.lockblock.gg
 0.0.0.0 play.lockedupmc.com
 0.0.0.0 play.lodestonemc.org
