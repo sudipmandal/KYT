@@ -796,6 +796,7 @@
 0.0.0.0 games.cinemax.cz
 0.0.0.0 games.dmm.co.jp
 0.0.0.0 games.firebiscuit.com
+0.0.0.0 games.gamerstogether.cz
 0.0.0.0 games.logrus.ru
 0.0.0.0 games.megacatstudios.com
 0.0.0.0 games.sega.com
@@ -1816,6 +1817,7 @@
 0.0.0.0 slasherrpg.in.th
 0.0.0.0 slayershock.com
 0.0.0.0 sloppyjoestudios.com
+0.0.0.0 slykingdom.com
 0.0.0.0 smakitgames.com
 0.0.0.0 smuta.games
 0.0.0.0 snail-na.qcplay.com
@@ -1894,6 +1896,7 @@
 0.0.0.0 steamcommunity.com
 0.0.0.0 steamdb.info
 0.0.0.0 steelcenturygroove.com
+0.0.0.0 steelgiants.online
 0.0.0.0 steelrising.com
 0.0.0.0 stegalosaurus.org
 0.0.0.0 stegosoftgames.com
