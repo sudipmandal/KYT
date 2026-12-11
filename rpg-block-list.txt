@@ -604,6 +604,7 @@
 0.0.0.0 electron.triangle4.com
 0.0.0.0 elementsdestiny.de
 0.0.0.0 elementsofdreams.com
+0.0.0.0 elex2.thqnordic.com
 0.0.0.0 elexgame.com
 0.0.0.0 elmarion.ru
 0.0.0.0 elseheartbreak.com
@@ -1010,6 +1011,7 @@
 0.0.0.0 javelinrl.wordpress.com
 0.0.0.0 jd.perfectworld.com
 0.0.0.0 jin-conception.com
+0.0.0.0 jjkrsurvivaton.shueisha-games.com
 0.0.0.0 jkgames.net
 0.0.0.0 jogward.com
 0.0.0.0 jordylakiere.net
@@ -1189,6 +1191,7 @@
 0.0.0.0 manatea.games
 0.0.0.0 mandragoragame.com
 0.0.0.0 mandragoragames.com
+0.0.0.0 maneatergame.com
 0.0.0.0 maplem.nexon.com
 0.0.0.0 maplestory.nexon.net
 0.0.0.0 maplestory2.nexon.com
@@ -1623,6 +1626,7 @@
 0.0.0.0 redashgame.com
 0.0.0.0 redblackspade.com
 0.0.0.0 redbluegames.com
+0.0.0.0 redkissgame.com
 0.0.0.0 rednexus.games
 0.0.0.0 redphialgames.com
 0.0.0.0 redskald.wordpress.com
@@ -2260,6 +2264,7 @@
 0.0.0.0 winnieshole.com
 0.0.0.0 winterwolves.com
 0.0.0.0 wirehead.com.au
+0.0.0.0 wishuponallama.com
 0.0.0.0 witheringrooms.com
 0.0.0.0 wiz.gamespark.jp
 0.0.0.0 wizardoflegend.com
@@ -3171,6 +3176,7 @@
 0.0.0.0 www.kodotsgames.com
 0.0.0.0 www.koei.com
 0.0.0.0 www.koeitecmoamerica.com
+0.0.0.0 www.kohachistudio.com
 0.0.0.0 www.komoejoy.com
 0.0.0.0 www.konami.com
 0.0.0.0 www.konami.jp
