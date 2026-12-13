@@ -2833,6 +2833,7 @@
 0.0.0.0 www.entasyonline.com
 0.0.0.0 www.enterthegungeon.com
 0.0.0.0 www.enterthezeal.com
+0.0.0.0 www.enthusiasticamateur.net
 0.0.0.0 www.entropiauniverse.com
 0.0.0.0 www.entropyadultgames.com
 0.0.0.0 www.eonaltar.com
