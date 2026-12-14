@@ -38,4 +38,4 @@ Primary discovery sources:
 Current unique RPG domain count: **4,181**.
 
 <!-- minecraft-domain-count -->
-Current unique domain count: **17,088**.
+Current unique domain count: **17,124**.
