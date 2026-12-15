@@ -2,3 +2,4 @@ google.com
 makecode.com
 canva.com
 mit.edu
+kahoot.it
