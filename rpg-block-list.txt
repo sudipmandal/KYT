@@ -8,6 +8,7 @@
 0.0.0.0 2leftthumbs.manakeep.com
 0.0.0.0 2pgames.net
 0.0.0.0 2zombie.com
+0.0.0.0 3571thegame.wordpress.com
 0.0.0.0 38studios.com
 0.0.0.0 3dxchat.com
 0.0.0.0 3xl.net
@@ -124,6 +125,7 @@
 0.0.0.0 ar-tonelico.jp
 0.0.0.0 arboriagame.com
 0.0.0.0 arcadia-vr.co.uk
+0.0.0.0 arcanemaelstrom.com
 0.0.0.0 arcanusonline.com
 0.0.0.0 arcaxer.com
 0.0.0.0 arcengames.com
@@ -384,6 +386,7 @@
 0.0.0.0 crimeagame.com
 0.0.0.0 crisiscoreff7r.com
 0.0.0.0 crossfire.real-time.com
+0.0.0.0 crownbird.yomibitoshirazu.com
 0.0.0.0 crownsgame.me
 0.0.0.0 crudelisgame.com
 0.0.0.0 cryofall.com
@@ -532,6 +535,7 @@
 0.0.0.0 doublerobot.com
 0.0.0.0 downtohell.reddevstudio.com
 0.0.0.0 downwellgame.com
+0.0.0.0 dqrpg.dragonquest.com
 0.0.0.0 dracoknight.com
 0.0.0.0 draconicechoes.com
 0.0.0.0 dragalialost.com
@@ -887,6 +891,7 @@
 0.0.0.0 habby.fun
 0.0.0.0 hackerguild.com
 0.0.0.0 hackgul.bn-ent.net
+0.0.0.0 halfgeekstudios.wordpress.com
 0.0.0.0 hammerting.com
 0.0.0.0 hangedbunnystudio.com
 0.0.0.0 hanghai.locojoy.com
@@ -1298,6 +1303,7 @@
 0.0.0.0 mundfish.com
 0.0.0.0 mundiproject.wix.com
 0.0.0.0 muonline.webzen.com
+0.0.0.0 muvluvtactics.muvluv.com
 0.0.0.0 my.163.com
 0.0.0.0 mygames888.info
 0.0.0.0 myoubouhcorp.eldhar.com
@@ -1380,6 +1386,8 @@
 0.0.0.0 nullpointerstudio.com
 0.0.0.0 nullreferencegames.com
 0.0.0.0 numinarpg.carrd.co
+0.0.0.0 nura.biz
+0.0.0.0 nurhyme.com
 0.0.0.0 nuskadamo.carrd.co
 0.0.0.0 nussygame.com
 0.0.0.0 nwatchgames.com
@@ -1413,6 +1421,7 @@
 0.0.0.0 optimus.games
 0.0.0.0 orakeonline.com
 0.0.0.0 orangepixel.net
+0.0.0.0 orbs.i-show-you.de
 0.0.0.0 orgaction.itch.io
 0.0.0.0 orubegamestudio.com
 0.0.0.0 osirisreborn.owlcat.games
@@ -1592,6 +1601,7 @@
 0.0.0.0 pw.giant.games
 0.0.0.0 pxz.channel.or.jp
 0.0.0.0 pxz2.bn-ent.net
+0.0.0.0 pylongame.com
 0.0.0.0 pyrodactyl.com
 0.0.0.0 qjnn.qq.com
 0.0.0.0 questychess.com
@@ -1838,6 +1848,7 @@
 0.0.0.0 sodadungeon.com
 0.0.0.0 sokuge.com
 0.0.0.0 solarsailgames.com
+0.0.0.0 solforgegame.com
 0.0.0.0 solidsstudiosolo.wixsite.com
 0.0.0.0 solitudegames.com
 0.0.0.0 sololeveling.netmarble.com
@@ -2055,6 +2066,7 @@
 0.0.0.0 thirdwild.com
 0.0.0.0 thomasgervraud.com
 0.0.0.0 thosewhocame.com
+0.0.0.0 threadsoftimegame.com
 0.0.0.0 thunderfulgames.com
 0.0.0.0 thunderlotusgames.com
 0.0.0.0 tideward.app
@@ -2713,6 +2725,7 @@
 0.0.0.0 www.devespressogames.com
 0.0.0.0 www.deviliangame.com
 0.0.0.0 www.devilwhiskey.com
+0.0.0.0 www.devolverdigital.com
 0.0.0.0 www.devteammeatpie.dev
 0.0.0.0 www.dex-rpg.com
 0.0.0.0 www.dfworkshop.net
@@ -2754,6 +2767,7 @@
 0.0.0.0 www.dragonfable.com
 0.0.0.0 www.dragonquest.com
 0.0.0.0 www.dragonquest.jp
+0.0.0.0 www.dragonsandtitans.com
 0.0.0.0 www.dragonsdogma.com
 0.0.0.0 www.dragonslunch.com
 0.0.0.0 www.dragonsprophetthegame.com
@@ -2891,6 +2905,7 @@
 0.0.0.0 www.fasoldgames.com
 0.0.0.0 www.fate-extra.jp
 0.0.0.0 www.fatesofort.com
+0.0.0.0 www.fazzlegames.com
 0.0.0.0 www.feiyufeidongman.com
 0.0.0.0 www.fellhuhn.com
 0.0.0.0 www.fellowtraveller.games
@@ -3751,6 +3766,7 @@
 0.0.0.0 www.solatorobo.com
 0.0.0.0 www.soldak.com
 0.0.0.0 www.somethingclassic.net
+0.0.0.0 www.songfromtheabyss.com
 0.0.0.0 www.sonicpowered.co.jp
 0.0.0.0 www.sorcererking.com
 0.0.0.0 www.sorcerersarena.com
@@ -4176,6 +4192,7 @@
 0.0.0.0 zipagames.com
 0.0.0.0 zntprod.com.br
 0.0.0.0 zodiac.kobojo.com
+0.0.0.0 zombiegrinder.com
 0.0.0.0 zoriagame.com
 0.0.0.0 zovgame.lofter.com
 0.0.0.0 zuurix.com
