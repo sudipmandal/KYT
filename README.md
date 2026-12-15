@@ -2,6 +2,16 @@
 
 This repository contains assorted personal utilities and configuration files.
 
+## Google Classroom approved domains
+
+[`GoogleClassroomAllowedDomains.txt`](GoogleClassroomAllowedDomains.txt) controls the approved navigation domains in the Google Classroom Web Android app. It is served at:
+
+https://sudipmandal.github.io/KYT/GoogleClassroomAllowedDomains.txt
+
+Enter one plain domain per line, such as `google.com` (included initially). Each entry allows that domain and its true subdomains over HTTPS; `google.com` does not allow `notgoogle.com` or `google.com.example.org`. Do not include URL schemes, paths, ports, or wildcards. Blank lines and full-line `#` comments are supported.
+
+The app refreshes this file when opened or resumed, with a short refresh throttle, and caches the last valid list for offline use. New installations use `google.com` until the first valid download. A successful download replaces the previous list; retain `google.com` for Classroom and Google sign-in. Failed, empty, oversized, or invalid downloads retain the previous list. GitHub Pages publication/caching may delay changes.
+
 ## Minecraft server block list
 
 `minecraft-block-list.txt` is a hosts-format list of publicly advertised Minecraft server domains. Every row uses:
