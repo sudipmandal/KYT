@@ -1351,6 +1351,7 @@
 0.0.0.0 nightowlgaming.net
 0.0.0.0 nightreign.eldenring.jp
 0.0.0.0 nikke-en.com
+0.0.0.0 nikke-fr.com
 0.0.0.0 nikke-jp.com
 0.0.0.0 nikke-kr.com
 0.0.0.0 nikke-sea.com
@@ -1505,6 +1506,7 @@
 0.0.0.0 plarium.com
 0.0.0.0 platypusadventures.com
 0.0.0.0 play.egames.com
+0.0.0.0 playacclaim.com
 0.0.0.0 playatlas.com
 0.0.0.0 playbloodstained.com
 0.0.0.0 playboundless.com
@@ -1943,6 +1945,7 @@
 0.0.0.0 stringsoffate.kz
 0.0.0.0 stroj.dev
 0.0.0.0 studio-eorari.com
+0.0.0.0 studiopizza.net
 0.0.0.0 stygianthegame.com
 0.0.0.0 subsetgames.com
 0.0.0.0 suho.433.co.kr
