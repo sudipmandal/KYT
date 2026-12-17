@@ -804,6 +804,7 @@
 0.0.0.0 areasurvival.cedlabs.net
 0.0.0.0 areasurvival.minehut.gg
 0.0.0.0 arefy.net
+0.0.0.0 arenaio.minehut.gg
 0.0.0.0 arenapvpkit.minehut.gg
 0.0.0.0 arenasmp1.minehut.gg
 0.0.0.0 areos.exaroton.me
@@ -878,6 +879,7 @@
 0.0.0.0 ascendpvp.opik.net
 0.0.0.0 ascensions.quest
 0.0.0.0 ascensionsmp.net
+0.0.0.0 asecretplace.minehut.gg
 0.0.0.0 asellus.mc.gg
 0.0.0.0 asertopia.estrogen.fr
 0.0.0.0 ash123456pmhggc.aternos.me
@@ -1584,6 +1586,7 @@
 0.0.0.0 blisspvpkits.minehut.gg
 0.0.0.0 blissranked2.minehut.gg
 0.0.0.0 blissrankedf.minehut.gg
+0.0.0.0 blisss2.minehut.gg
 0.0.0.0 blisssffa.minehut.gg
 0.0.0.0 blisssfffa.minehut.gg
 0.0.0.0 blisssharks.minehut.gg
@@ -1875,6 +1878,7 @@
 0.0.0.0 bridger.land
 0.0.0.0 bridgerwest.minehut.gg
 0.0.0.0 bridgerworld.aternos.me
+0.0.0.0 bridgetsmp.minehut.gg
 0.0.0.0 brightworksmc.com
 0.0.0.0 brithnobar.com
 0.0.0.0 bro-net.exaroton.me
@@ -2063,6 +2067,7 @@
 0.0.0.0 byte.playwithbao.com
 0.0.0.0 bytelands.minehut.gg
 0.0.0.0 bz.atownyserver.com
+0.0.0.0 c-s.minc.de
 0.0.0.0 c.nerd.nu
 0.0.0.0 c00lber.minehut.gg
 0.0.0.0 c0rrup43d.aternos.me
@@ -2244,6 +2249,7 @@
 0.0.0.0 chartreux.aternos.host
 0.0.0.0 chau25102010.aternos.me
 0.0.0.0 chaysmp.aternos.me
+0.0.0.0 chazed.minehut.gg
 0.0.0.0 chbrothersmp.minehut.gg
 0.0.0.0 cheap-2.nextercloud.com
 0.0.0.0 chebishmc.net
@@ -2678,6 +2684,7 @@
 0.0.0.0 craftorium.fun
 0.0.0.0 craftplay.pl
 0.0.0.0 craftservs.aternos.me
+0.0.0.0 craftsmp-tbom.aternos.me
 0.0.0.0 craftsmp.org
 0.0.0.0 craftstones.mcpro.io
 0.0.0.0 craftsurvive2024.aternos.me
@@ -2991,6 +2998,7 @@
 0.0.0.0 darksmpnet.aternos.me
 0.0.0.0 darksmpvp.falix.gg
 0.0.0.0 darksole.aternos.me
+0.0.0.0 darksoulcafe.minehut.gg
 0.0.0.0 darkteddy.fun
 0.0.0.0 darkvoidback.aternos.me
 0.0.0.0 darkwash.minehut.gg
@@ -3755,6 +3763,7 @@
 0.0.0.0 endcrystal.me
 0.0.0.0 endcrystasmp.minehut.gg
 0.0.0.0 enderbyteprograms.net
+0.0.0.0 endercity.net
 0.0.0.0 endercraft.com.br
 0.0.0.0 endercraft21.mcsh.io
 0.0.0.0 enderealm.me
@@ -4120,6 +4129,7 @@
 0.0.0.0 farmerbob.minehut.gg
 0.0.0.0 farmfriendz.minehut.gg
 0.0.0.0 farmland.mcplay.fun
+0.0.0.0 farmlift.minehut.gg
 0.0.0.0 farmme.minehut.gg
 0.0.0.0 fartfartnug.minehut.gg
 0.0.0.0 farukhmaroof100.aternos.me
@@ -4332,6 +4342,7 @@
 0.0.0.0 forgemc.elixirno.de
 0.0.0.0 forgoteggnog.minehut.gg
 0.0.0.0 forgottenfortress.apexmc.co
+0.0.0.0 forgottenlands.xyz
 0.0.0.0 fork.joinserver.ru
 0.0.0.0 fornicity.com.br
 0.0.0.0 forrealsmp.aternos.me
@@ -6644,6 +6655,7 @@
 0.0.0.0 liangj.aternos.me
 0.0.0.0 libdevel-enzyme.tun.ply.gg
 0.0.0.0 libercraft.net
+0.0.0.0 libertmc.com.br
 0.0.0.0 libertysmp.aternos.me
 0.0.0.0 librecraft.com
 0.0.0.0 libremc.com
@@ -7084,6 +7096,7 @@
 0.0.0.0 maltacraft.net
 0.0.0.0 maminw.aternos.me
 0.0.0.0 manacraftmmo.duckdns.org
+0.0.0.0 manadaxz.minehut.gg
 0.0.0.0 manameta.net
 0.0.0.0 manchsmp.mcsh.io
 0.0.0.0 mandiocanos.aternos.me
@@ -8183,6 +8196,7 @@
 0.0.0.0 mc.sapphiremc.xyz
 0.0.0.0 mc.sarp.gg
 0.0.0.0 mc.satipocraft.net
+0.0.0.0 mc.satnetwork.fun
 0.0.0.0 mc.saukon.net
 0.0.0.0 mc.savline.net
 0.0.0.0 mc.sbmc.space
@@ -8799,6 +8813,7 @@
 0.0.0.0 mimey.aternos.me
 0.0.0.0 mimicsmp.de
 0.0.0.0 mimisemi.aternos.me
+0.0.0.0 min3bud.minehut.gg
 0.0.0.0 mina0413.aternos.me
 0.0.0.0 minamikaze.hopto.org
 0.0.0.0 minaqcraft.aternos.me
@@ -9907,6 +9922,7 @@
 0.0.0.0 officialsupersmp.aternos.me
 0.0.0.0 officialvoid.xyz
 0.0.0.0 offtheair.aternos.me
+0.0.0.0 often.minehut.gg
 0.0.0.0 og.smp.mc
 0.0.0.0 ogdonutsmp.org
 0.0.0.0 ogguyssmp.aternos.me
@@ -10731,6 +10747,7 @@
 0.0.0.0 play.azurius.us
 0.0.0.0 play.azurox.net
 0.0.0.0 play.azuryth.com
+0.0.0.0 play.azzuracraft.net
 0.0.0.0 play.b-side.vip
 0.0.0.0 play.baconetworks.com
 0.0.0.0 play.badersmp.net
@@ -10879,6 +10896,7 @@
 0.0.0.0 play.botmc.fun
 0.0.0.0 play.botwagers.net
 0.0.0.0 play.boxaura.fun
+0.0.0.0 play.boxchampions.net
 0.0.0.0 play.boxclash.net
 0.0.0.0 play.boxpvp.net
 0.0.0.0 play.boxrealm.net
@@ -11165,6 +11183,7 @@
 0.0.0.0 play.crimemc.xyz
 0.0.0.0 play.crimsoningot.net
 0.0.0.0 play.crittercraft.org
+0.0.0.0 play.crockedsmp.com
 0.0.0.0 play.cromp.fun
 0.0.0.0 play.cropsmc.com
 0.0.0.0 play.crownmc.space
@@ -12863,6 +12882,7 @@
 0.0.0.0 play.primecoremc.xyz
 0.0.0.0 play.primecraft.net
 0.0.0.0 play.primelandmc.net
+0.0.0.0 play.primenation.fun
 0.0.0.0 play.primenw.net
 0.0.0.0 play.primesmp.fun
 0.0.0.0 play.primeursmp.fun
@@ -13086,6 +13106,7 @@
 0.0.0.0 play.satnetwork.fun
 0.0.0.0 play.saturnianwolves.xyz
 0.0.0.0 play.saturnmc.fun
+0.0.0.0 play.saturnmc.org
 0.0.0.0 play.satyria.fr
 0.0.0.0 play.sawitmc.my.id
 0.0.0.0 play.sbworldmc.com
@@ -13745,6 +13766,7 @@
 0.0.0.0 play.vxrealm.top
 0.0.0.0 play.wabbitsmp.org
 0.0.0.0 play.wafflemc.in
+0.0.0.0 play.wafflesg.us.com
 0.0.0.0 play.wafflesmp.gg
 0.0.0.0 play.waffmc.fun
 0.0.0.0 play.waffymc.online
@@ -14126,6 +14148,7 @@
 0.0.0.0 privatesevrer.aternos.me
 0.0.0.0 priyojit007.aternos.me
 0.0.0.0 pro-1.pterodactyl.in
+0.0.0.0 produce.minehut.gg
 0.0.0.0 production-avon.gl.joinmc.link
 0.0.0.0 profactionrp.aternos.me
 0.0.0.0 professionalsclub.modrinth.gg
@@ -14336,6 +14359,7 @@
 0.0.0.0 randallsmp.aternos.me
 0.0.0.0 randomfun.aternos.me
 0.0.0.0 randomitempicker.aternos.me
+0.0.0.0 randomkitz.minehut.gg
 0.0.0.0 randomservermc.ddns.net
 0.0.0.0 randomvanilla.bukkit.eu
 0.0.0.0 randorcraft.aternos.me
@@ -14554,6 +14578,7 @@
 0.0.0.0 riverside.gg
 0.0.0.0 rizzgodssmp.aternos.me
 0.0.0.0 rizzlersmprbtz.aternos.me
+0.0.0.0 rizzmines.minehut.gg
 0.0.0.0 rlc.apollonetwork.org
 0.0.0.0 rlc.craftersland.org
 0.0.0.0 rlcraft.chickentemple.com
@@ -14645,6 +14670,7 @@
 0.0.0.0 rulexmc.mcsh.io
 0.0.0.0 rumblerealm.aternos.me
 0.0.0.0 runecraftmc.com
+0.0.0.0 runes.minehut.gg
 0.0.0.0 runesmp.com
 0.0.0.0 runicmc.com
 0.0.0.0 runicmc.mine.bz
@@ -14652,6 +14678,7 @@
 0.0.0.0 rupturemc.net
 0.0.0.0 rusdungeonworld.aternos.me
 0.0.0.0 rusticmc.org
+0.0.0.0 rustyomen.minehut.gg
 0.0.0.0 rxshards.aternos.me
 0.0.0.0 rxxserver.online
 0.0.0.0 ry4181.aternos.me
@@ -14671,6 +14698,7 @@
 0.0.0.0 s2l1.aternos.me
 0.0.0.0 s3.aternos.me
 0.0.0.0 s3rv3rsmp.minehut.gg
+0.0.0.0 s3steallfee.minehut.gg
 0.0.0.0 s5unbound.aternos.me
 0.0.0.0 s7.lax.us.tarohosting.lat
 0.0.0.0 s79.titanaxe.com
@@ -14738,6 +14766,7 @@
 0.0.0.0 scarecrow779.aternos.me
 0.0.0.0 scarnium.org
 0.0.0.0 scarvoidsmp.aternos.me
+0.0.0.0 scegsmp.minehut.gg
 0.0.0.0 sceplix.mcserver.us
 0.0.0.0 sceptre.aternos.me
 0.0.0.0 scgamez.shock.gg
@@ -14772,6 +14801,7 @@
 0.0.0.0 scraps.pyroneon.net
 0.0.0.0 scril.pokus.cc
 0.0.0.0 scrimzsmp.xyz
+0.0.0.0 scriptkitpvp.minehut.gg
 0.0.0.0 scriptsmp.mcplay.fun
 0.0.0.0 scriptwa.aternos.me
 0.0.0.0 scriptware.aternos.me
