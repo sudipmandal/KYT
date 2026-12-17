@@ -656,6 +656,7 @@
 0.0.0.0 eu.4game.com
 0.0.0.0 eu.finalfantasyxiv.com
 0.0.0.0 evercraftonline.com
+0.0.0.0 everhoodgame.com
 0.0.0.0 everlane-online.de
 0.0.0.0 everquestonlineadventures.station.sony.com
 0.0.0.0 everslaught.com
@@ -917,6 +918,7 @@
 0.0.0.0 hellwarders.com
 0.0.0.0 hero-wars.com
 0.0.0.0 hero.ejoy.com
+0.0.0.0 herobeatstudios.com
 0.0.0.0 heroes-p.channel.or.jp
 0.0.0.0 heroesofmyths.info
 0.0.0.0 heroesofscienceandfiction.com
@@ -3768,6 +3770,7 @@
 0.0.0.0 www.solasta-game.com
 0.0.0.0 www.solatorobo.com
 0.0.0.0 www.soldak.com
+0.0.0.0 www.solshogunate.com
 0.0.0.0 www.somethingclassic.net
 0.0.0.0 www.songfromtheabyss.com
 0.0.0.0 www.sonicpowered.co.jp
@@ -3852,6 +3855,7 @@
 0.0.0.0 www.sunnydemeanorgames.com
 0.0.0.0 www.sunsetarcticgames.com
 0.0.0.0 www.suparobo.jp
+0.0.0.0 www.super-debt.com
 0.0.0.0 www.supercanemagic.com
 0.0.0.0 www.superchibiknight.com
 0.0.0.0 www.superdungeonbros.com
