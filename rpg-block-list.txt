@@ -3011,6 +3011,7 @@
 0.0.0.0 www.giikugames.com
 0.0.0.0 www.gilligames.com
 0.0.0.0 www.gillisgames.com
+0.0.0.0 www.gilongworld.com
 0.0.0.0 www.girlsfrontline.co.kr
 0.0.0.0 www.girlwhosees.com
 0.0.0.0 www.gleanerheights.com
@@ -4135,6 +4136,7 @@
 0.0.0.0 www.xploquest.com
 0.0.0.0 www.xseedgames.com
 0.0.0.0 www.xsyon.com
+0.0.0.0 www.xxlwoofia.com
 0.0.0.0 www.yaga-game.com
 0.0.0.0 www.yellowking.com
 0.0.0.0 www.yo252yo.com

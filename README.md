@@ -45,7 +45,7 @@ Primary discovery sources:
 - Daily web search for RPG, MMORPG, and browser role-playing websites, with relevance checks and exclusions for generic search, social, wiki, news, and storefront domains
 
 <!-- rpg-domain-count -->
-Current unique RPG domain count: **4,206**.
+Current unique RPG domain count: **4,208**.
 
 <!-- minecraft-domain-count -->
 Current unique domain count: **17,267**.
