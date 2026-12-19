@@ -164,6 +164,7 @@
 0.0.0.0 2p1t.com
 0.0.0.0 2p2t.org
 0.0.0.0 2perienceorb.minehut.gg
+0.0.0.0 2pvpmc.minehut.gg
 0.0.0.0 2s2m.tk
 0.0.0.0 2schoolsmp.aternos.me
 0.0.0.0 2weekphaese.minehut.gg
@@ -258,6 +259,7 @@
 0.0.0.0 810waters.minehut.gg
 0.0.0.0 8b8t.me
 0.0.0.0 8b8t.xyz
+0.0.0.0 8balldungeon.minehut.gg
 0.0.0.0 8erpg.aternos.me
 0.0.0.0 8k5smp.aternos.me
 0.0.0.0 8miningpvp8s21.aternos.me
@@ -313,6 +315,7 @@
 0.0.0.0 abysskkits.minehut.gg
 0.0.0.0 abyssminesss.minehut.gg
 0.0.0.0 abyssmpkit.minehut.gg
+0.0.0.0 abysspvp.minehut.gg
 0.0.0.0 abysssmp1231.minehut.gg
 0.0.0.0 abysssteal.softhost.fun
 0.0.0.0 abyssxstable.minehut.gg
@@ -1630,6 +1633,7 @@
 0.0.0.0 blockmobs.net
 0.0.0.0 blockpvp64.minefort.com
 0.0.0.0 blockrealm.fun
+0.0.0.0 blockrushog.minehut.gg
 0.0.0.0 blocksmc.com
 0.0.0.0 blocksmp.top
 0.0.0.0 blocksofiron.serverprism.online
@@ -2147,6 +2151,7 @@
 0.0.0.0 cartercraft123.aternos.me
 0.0.0.0 cartpvpgens.minehut.gg
 0.0.0.0 cartsgen.minehut.gg
+0.0.0.0 cartss.minehut.gg
 0.0.0.0 cashcpvp.minehut.gg
 0.0.0.0 cashwad.minehut.gg
 0.0.0.0 caspiasmp.minehut.gg
@@ -2312,6 +2317,7 @@
 0.0.0.0 chineseballoon.aternos.me
 0.0.0.0 chips.lets.game
 0.0.0.0 chlebagang.aternos.me
+0.0.0.0 choclategens.minehut.gg
 0.0.0.0 chocxzsmp.minehut.gg
 0.0.0.0 chr1stmasfam.minehut.gg
 0.0.0.0 chris4324234.aternos.me
@@ -3323,6 +3329,7 @@
 0.0.0.0 donutboxx.minehut.gg
 0.0.0.0 donutnetwork.eu
 0.0.0.0 donutnw.aternos.me
+0.0.0.0 donutskp.minehut.gg
 0.0.0.0 donutsmp.minehut.gg
 0.0.0.0 donutsmp.net
 0.0.0.0 donutsmpcopp.minehut.gg
@@ -3945,6 +3952,7 @@
 0.0.0.0 eubedwars.net
 0.0.0.0 euger-01.bagelhosting.net
 0.0.0.0 eulachon.aternos.host
+0.0.0.0 eunstablesmp.minehut.gg
 0.0.0.0 eupvp.hardmode.pro
 0.0.0.0 euriismp.falixsrv.me
 0.0.0.0 euronet.server46.me
@@ -5519,6 +5527,7 @@
 0.0.0.0 hypermob.happyminecraft.com
 0.0.0.0 hypernix.fun
 0.0.0.0 hyperpvp.aternos.me
+0.0.0.0 hyperrevolution732.mcsh.io
 0.0.0.0 hyperrsmp.minehut.gg
 0.0.0.0 hypersky.mcnetwork.me
 0.0.0.0 hypersmp.mcsh.io
@@ -6311,6 +6320,7 @@
 0.0.0.0 kingdomhc12.minehut.gg
 0.0.0.0 kingdomkits2.minehut.gg
 0.0.0.0 kingdomofgamerssmp.skailarhost.com
+0.0.0.0 kingdomorg.aternos.me
 0.0.0.0 kingdompvp.mc-world.net
 0.0.0.0 kingdoms-mc.com
 0.0.0.0 kingdoms.network
@@ -7033,6 +7043,7 @@
 0.0.0.0 macebotz.minehut.gg
 0.0.0.0 macebrawl.minehut.gg
 0.0.0.0 macedgens.minehut.gg
+0.0.0.0 macedgensz.minehut.gg
 0.0.0.0 macedgeny.minehut.gg
 0.0.0.0 maceelyffa.minehut.gg
 0.0.0.0 macefightsmp.minehut.gg
@@ -7881,6 +7892,7 @@
 0.0.0.0 mc.manacube.org
 0.0.0.0 mc.mangiopizzaconcoca.aternos.me
 0.0.0.0 mc.maniamc.network
+0.0.0.0 mc.marcloud.net
 0.0.0.0 mc.massstora.com
 0.0.0.0 mc.mastersurvival.eu
 0.0.0.0 mc.matecraft.org
@@ -7997,6 +8009,7 @@
 0.0.0.0 mc.nexanow.live
 0.0.0.0 mc.nexoriarealms.xyz
 0.0.0.0 mc.nexus-mc.net
+0.0.0.0 mc.nexusmp.fun
 0.0.0.0 mc.nightfight.org
 0.0.0.0 mc.nightscale.space
 0.0.0.0 mc.nihlus.net
@@ -9082,6 +9095,7 @@
 0.0.0.0 minionize.minehut.gg
 0.0.0.0 miniorcraftsmp.aternos.me
 0.0.0.0 minirush.de
+0.0.0.0 minocore.minehut.gg
 0.0.0.0 minor.minerack.fun
 0.0.0.0 mintsmp.net
 0.0.0.0 mintsurvival.com
@@ -9134,6 +9148,7 @@
 0.0.0.0 mobismp.aternos.me
 0.0.0.0 mobmasters.minehut.gg
 0.0.0.0 mobrealm.minehut.gg
+0.0.0.0 mobsiegemc.minehut.gg
 0.0.0.0 mobyscraft.net
 0.0.0.0 mobzen.minehut.gg
 0.0.0.0 moca.beanshosting.net
@@ -9885,6 +9900,7 @@
 0.0.0.0 ns517489.ip-158-69-27.net
 0.0.0.0 nsbhainetwork.aternos.me
 0.0.0.0 ntdsmp.aternos.me
+0.0.0.0 ntx1.minehut.gg
 0.0.0.0 nuas.aternos.me
 0.0.0.0 nuclearannihilation.falixsrv.me
 0.0.0.0 nuclearhaven.com
@@ -9990,6 +10006,7 @@
 0.0.0.0 omlet.fun
 0.0.0.0 omri9101wga.aternos.me
 0.0.0.0 omuryigitcakir.aternos.me
+0.0.0.0 onandonsmp.minehut.gg
 0.0.0.0 onbsmp.net
 0.0.0.0 one-ice.aternos.me
 0.0.0.0 one8factions.eu
@@ -10432,6 +10449,7 @@
 0.0.0.0 piggysmp.lol
 0.0.0.0 piglin.hostify.cz
 0.0.0.0 piglinsmp.exaroton.me
+0.0.0.0 pigslapp.minehut.gg
 0.0.0.0 pikablox.b-craft.org
 0.0.0.0 pikachusmponline.aternos.me
 0.0.0.0 pikacraft-qwmy.aternos.me
@@ -12941,6 +12959,7 @@
 0.0.0.0 play.prysmania.com
 0.0.0.0 play.puffysmp.org
 0.0.0.0 play.pugminespiratefinds.com
+0.0.0.0 play.pulsedmc.net
 0.0.0.0 play.pulsemc.org
 0.0.0.0 play.punkcraft.org
 0.0.0.0 play.puremcvanilla.com
@@ -13049,6 +13068,7 @@
 0.0.0.0 play.rexocraft.com
 0.0.0.0 play.rexorcraft.com
 0.0.0.0 play.reyem.cc
+0.0.0.0 play.reyesmc.net
 0.0.0.0 play.rhinomc.net
 0.0.0.0 play.ricenetwork.xyz
 0.0.0.0 play.richasians.fun
@@ -13658,6 +13678,7 @@
 0.0.0.0 play.unityhosting.xyz
 0.0.0.0 play.universal-mc.com
 0.0.0.0 play.universalgaming.us
+0.0.0.0 play.universalmc.fun
 0.0.0.0 play.unixmc.com
 0.0.0.0 play.unknownz.net
 0.0.0.0 play.unluckymc.net
@@ -13813,6 +13834,7 @@
 0.0.0.0 play.watermc.es
 0.0.0.0 play.watermc.in
 0.0.0.0 play.watermc.live
+0.0.0.0 play.watermc.nl
 0.0.0.0 play.wavecraft.net
 0.0.0.0 play.wavemc.kr
 0.0.0.0 play.wcraft.xyz
