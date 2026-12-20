@@ -840,6 +840,7 @@
 0.0.0.0 gget.ggame.jp
 0.0.0.0 ghostlore.sg
 0.0.0.0 giantsuprising.com
+0.0.0.0 gilongworld.com
 0.0.0.0 gj.gameflier.com
 0.0.0.0 gj.mangot5.com
 0.0.0.0 gjol.gamebar.com
@@ -1657,6 +1658,7 @@
 0.0.0.0 remnantsgame.com
 0.0.0.0 remtairy.com
 0.0.0.0 rephial.org
+0.0.0.0 reprise.tales-ch.jp
 0.0.0.0 resonite.com
 0.0.0.0 retropc.net
 0.0.0.0 rev.mail.ru
