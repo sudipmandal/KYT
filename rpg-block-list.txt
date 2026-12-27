@@ -1526,6 +1526,7 @@
 0.0.0.0 playism-games.com
 0.0.0.0 playism.com
 0.0.0.0 playito.com
+0.0.0.0 playkingfish.com
 0.0.0.0 playlayer2.com
 0.0.0.0 playm2m.org
 0.0.0.0 playminicraft.com
@@ -2805,6 +2806,7 @@
 0.0.0.0 www.dungeoncrawl.org
 0.0.0.0 www.dungeoneers.com
 0.0.0.0 www.dungeonlandgame.com
+0.0.0.0 www.dungeonlurker.com
 0.0.0.0 www.dungeonofdragonknight.com
 0.0.0.0 www.dungeonpunksgame.com
 0.0.0.0 www.dungeonscavenger.com
