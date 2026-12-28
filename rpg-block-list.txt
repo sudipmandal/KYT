@@ -360,6 +360,7 @@
 0.0.0.0 comixzero.com
 0.0.0.0 commentout.info
 0.0.0.0 concode.co
+0.0.0.0 conqthegame.com
 0.0.0.0 conquest.spellforce.com
 0.0.0.0 conquistadorthegame.com
 0.0.0.0 corepunk.com
@@ -3022,6 +3023,7 @@
 0.0.0.0 www.girlwhosees.com
 0.0.0.0 www.gleanerheights.com
 0.0.0.0 www.gloriavictisgame.com
+0.0.0.0 www.glowmade.com
 0.0.0.0 www.god-wars.com
 0.0.0.0 www.godfall.com
 0.0.0.0 www.gods-game.com
@@ -3560,6 +3562,7 @@
 0.0.0.0 www.playuntrusted.com
 0.0.0.0 www.playvoidgate.com
 0.0.0.0 www.playwildterra.com
+0.0.0.0 www.playwolcen.com
 0.0.0.0 www.playwwo.com
 0.0.0.0 www.plrepin.com
 0.0.0.0 www.pocketlegends.com
@@ -3943,6 +3946,7 @@
 0.0.0.0 www.themolassesflood.com
 0.0.0.0 www.themoonhell.com
 0.0.0.0 www.theninja-rpg.com
+0.0.0.0 www.thepinesgame.com
 0.0.0.0 www.theredsolstice.com
 0.0.0.0 www.theriansaga.com
 0.0.0.0 www.therogueprinceofpersia.com
@@ -3960,6 +3964,7 @@
 0.0.0.0 www.throneoflies.com
 0.0.0.0 www.thylacinestudios.com
 0.0.0.0 www.thymesia.info
+0.0.0.0 www.tian-ji-game.com
 0.0.0.0 www.tibia.com
 0.0.0.0 www.tiltedmill.com
 0.0.0.0 www.tim.org
