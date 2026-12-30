@@ -882,9 +882,11 @@
 0.0.0.0 grimmshollow.tumblr.com
 0.0.0.0 grimmtonic.com
 0.0.0.0 grimorioofgames.com
+0.0.0.0 grindmoor.com
 0.0.0.0 groundbreakgames.wixsite.com
 0.0.0.0 guardianpj.com
 0.0.0.0 guarunaut.com.br
+0.0.0.0 guidelight.games
 0.0.0.0 guildwars.com
 0.0.0.0 guinxu.com
 0.0.0.0 gunfire.herojoys.com
