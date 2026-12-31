@@ -359,6 +359,7 @@
 0.0.0.0 colt-canyon.com
 0.0.0.0 comixzero.com
 0.0.0.0 commentout.info
+0.0.0.0 conantheblackpyramid.com
 0.0.0.0 concode.co
 0.0.0.0 conqthegame.com
 0.0.0.0 conquest.spellforce.com
@@ -980,6 +981,7 @@
 0.0.0.0 immortalthegame.com
 0.0.0.0 immunegame.com
 0.0.0.0 imperatumgame.com
+0.0.0.0 impress.games
 0.0.0.0 incelebrationofviolence.com
 0.0.0.0 incursion.eveonline.com
 0.0.0.0 indiedir.com
@@ -1085,6 +1087,7 @@
 0.0.0.0 kofallstar.netmarble.com
 0.0.0.0 kofallstar.netmarble.jp
 0.0.0.0 konami.com
+0.0.0.0 konosuba-machisuba.com
 0.0.0.0 konung.1c.ru
 0.0.0.0 korvux.pro
 0.0.0.0 kotogames.com
@@ -1585,6 +1588,7 @@
 0.0.0.0 princessconnect.i3play.com
 0.0.0.0 princessconquest.com
 0.0.0.0 prjp.blueoath.com
+0.0.0.0 probablymonsters.com
 0.0.0.0 prodigythegame.com
 0.0.0.0 product.gree.net
 0.0.0.0 progressorders.bushiroadgames.com
@@ -2508,6 +2512,7 @@
 0.0.0.0 www.beyond-dawn.com
 0.0.0.0 www.bibots-game.com
 0.0.0.0 www.bigbluebubble.com
+0.0.0.0 www.bigfangames.com
 0.0.0.0 www.bigpoint.com
 0.0.0.0 www.bigpoint.net
 0.0.0.0 www.bigsugar.games
@@ -3688,6 +3693,7 @@
 0.0.0.0 www.sacred3.it
 0.0.0.0 www.sacredfiregame.com
 0.0.0.0 www.sacredlegendsgame.com
+0.0.0.0 www.sadsocket.com
 0.0.0.0 www.sakuraprin.com
 0.0.0.0 www.salemthegame.com
 0.0.0.0 www.salmonraws.com
