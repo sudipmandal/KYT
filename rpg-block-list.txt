@@ -150,6 +150,7 @@
 0.0.0.0 asia.runefactory.com
 0.0.0.0 asia.sega.com
 0.0.0.0 assaultlily.jp
+0.0.0.0 astalon.dangenentertainment.com
 0.0.0.0 astra.hybeim.com
 0.0.0.0 astrabestiary.com
 0.0.0.0 astraeoratio.plaync.com
